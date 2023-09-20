@@ -1,0 +1,43 @@
+# Task Flows 
+## Scenario 1
+A staff Creating an account successfully 
+| User | 1. Gather all information for creating a staff user in the coffeemaker system. Information includes a unique username and a password.   | 2. Select the option “Create an account” | 3. Select the option “create staff account” |    4. Input valid information for the new staff information.| 5. Hit the create account button. |
+|-|-|-|-|-|-|
+|System |       | Create a clickable button with descriptive text inside it that is displayed on the main page of the coffeemaker application. | Create a clickable button with descriptive text inside it displayed on the page followed through the previous flow.     |    A page with a text field for entering a username, and password, and repeat the password.     | A clickable button will create the staff account.      |
+| Consideration | |The button should be displayed middle center of the page.|The button should be displayed middle center of the page.| Required fields<br> User Name: <br> Password: <br>Repeat Password: <br>These fields are required. The password is a 6-20 character field length.| After successfully creating a customer account. A message is displayed to the user “customer account created successfully” and then prompted to login into the coffeemaker system. |
+## Scenario 2
+A Customer Creating an account successfully
+| User | 1. Gather all information for creating a customer account in the coffeemaker system. Information includes a unique username and a password. | 2. Select the option “Create an account”| 3. Select the option “create a customer account”| 4. Input valid information for the new customer information. | 5. Hit the create account button. |
+|-|-|-|-|-|-|
+| System| | Create a clickable button with descriptive text inside it that is displayed on the main page of the coffeemaker application. | Create a clickable button with descriptive text inside it displayed on the page followed through the previous flow. | A page with a text field for entering a username, and password, and repeat the password. | A clickable button will create the staff account. |
+| Consideration| | The button should be displayed middle center of the page.| The button should be displayed middle center of the page.| Required fields<be> User Name: <be> Password: <br>  Repeat Password:<br> These fields are required.  The password is a 6-20 character field length.|After successfully  creating a customer account. A message is displayed to the user “customer account created successfully” and then prompted to login into the coffeemaker system.  |
+
+
+## Scenario 3
+A user creates an account unsuccessfully without any input  
+| User | 1. Gather all information for creating a customer account in the coffeemaker system. Information includes a unique username and a password.  | 2. Select the option “Create an account” |  3. Select the option “create a customer account” or “create a staff account” | 4. Leave all the inputs empty  | 5. Hit the create account button and observe the result of the action.  |
+|-|-|-|-|-|-|
+| System | | Create a clickable button with descriptive text inside it that is displayed on the main page of the coffeemaker application.  | Create a clickable button with descriptive text inside it displayed on the page followed through the previous flow. | A page with a text field for entering a username, and password, and repeat the password.  |  If the values for the required fields have not been entered then the account is not created create and the user is prompted again to enter the values again.  |
+| Consideration | | The button should be displayed middle center of the page. | The button should be displayed middle center of the page. | Required fields<br> User Name:<br>  Password:<br> Repeat Password:<br> These fields are required. The password is a 6-20 character field length. | The fields highlighted are a light red showing the inputs required. A message should also be displayed to let the user know that inputs are required.|
+
+## Scenario 4
+A user Creating an account with an unmatched password repeat
+| User | 1. Gather all information for creating a customer account in the coffeemaker system. Information includes a unique username and a password. | 2. Select the option “Create an account” | 3. Select the option “create a customer account” or “create a staff account” | 4. input a username and a password. The two password fields should be different. | 5. Hit the create account button and observe the result of the action. |
+|-|-|-|-|-|-|
+| System | | Create a clickable button with descriptive text inside it that is displayed on the main page of the coffeemaker application. | Create a clickable button with descriptive text inside it displayed on the page followed through the previous flow.  | A page with a text field for entering a username: <br> password:<br>  repeat password:<br>  | If the values for the password and repeat password entered do not match  account is not created  and the user is prompted again to enter the values again. |
+| Consideration | | The button should be displayed middle center of the page. | The button should be displayed middle center of the page. | Required fields <br>User Name: <br> Password: <br> Repeat Password:<br> These fields are required. The password is a 6-20 character field length. | The fields highlighted are a light red showing the inputs required. A message should also be displayed to let the user know that passwords do not match and they should be entered again. |
+
+# WireFrame
+![](https://github.ncsu.edu/engr-csc326-spring2023/csc326-TP-203-1/blob/epkite/user-login-wireframes/images/Create_User_Wireframe.png)
+# Design Explanation
+Scenario #1 and #2:<br>
+We wanted to make a clear distinction between the 'Create an Account' and 'Log in' buttons and so made the 'Create an Account' button larger and placed it below the 'Log in' button, as has become industry standard. For both creating a new customer and creating a new staff account, the required information is the same so it made the most sense to have the same page on the front end that just uses different code on the backend. If all the information is correct, the user is brought to the login page automatically instead of bringing them back to the homepage to take one less transition out of the process. All pages are designed with calming colors and with simple, clear, and descriptive designs and text to make the use of our webpage as pleasant an experience as possible.
+
+Scenario #3 and #4:<br>
+The initial steps are the same, the only difference is that the user has invalid inputs. In the event of an error when inputting information, the faulty textbox is highlighted red and the requirement(s) not met are listed next to it in red text to make it stand out. This goes for both a lack of input, as in scenario 3, and with mismatched password inputs, as in scenario 4. In both cases, the textbox is cleared and the user is given another chance to give valid input. Red was chosen to show mistakes as it contrasts well with the background color as well as being a clear indication of something being wrong, working with the psychological relation of red with blood, which should not be seen, from an evolutionary standpoint.<br>
+
+We don't currently have a text-to-speech system or a braille version of the website, but we could consider adding that in a future version. Along with that, we considered how the page would look to all major variations of colorblindness, as well as the website being used by the elderly and by younger people who may have trouble reading small text. The font, design, and colors were all chosen to feel welcoming to all users.
+# Requirements Assumption
+In designing wireframes for these scenarios, we made the usual assumptions a team makes, such as the user understanding English, has the use of a mouse and keyboard to click and type, and that they are a regular or a staff at the shop who wouldn't mind making an account instead of someone passing through who would rather just go through as a guest. <br>
+
+Along with the usual assumption a team like ours would make when designing a frontend for something like this, we also made on large one that may have to change in the future, depending on how our whole group's vision of the project evolves over time. That assumption is that staff and customers need the same information to create an account. For how we have it now is fine for a small coffee shop, but a large one may want more cybersecurity for their accounts which would necessitate more information on the creation of an account. For what it's worth, our team stands behind our decision of having customers and staff the same information when creating a new account.
